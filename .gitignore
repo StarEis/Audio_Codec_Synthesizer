@@ -1,0 +1,10 @@
+# Vivado and simulator outputs
+build/
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+webtalk*
+vivado_pid*
