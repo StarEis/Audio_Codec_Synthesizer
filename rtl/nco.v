@@ -6,16 +6,16 @@ module nco #(
   input wire clk_i,
   input wire rst_n_i,
 
-  input wire [$clog2(G_CLK_FREQ / 2) - 1:0] control_word_i,
+  input wire [$clog2(G_CLK_FREQ) - 1:0] control_word_i,
 
-  output reg [$clog2(G_CLK_FREQ / 2) - 1:0] freq_o
+  output reg [$clog2(G_CLK_FREQ) - 1:0] freq_o
 );
 
 
 
-reg [$clog2(G_CLK_FREQ / 2) - 1:0] cnt_s;
+reg [$clog2(G_CLK_FREQ) - 1:0] cnt_s;
 
-reg [$clog2(G_CLK_FREQ / 2) - 1:0] current_word_s;
+reg [$clog2(G_CLK_FREQ) - 1:0] current_word_s;
 
 always @(posedge clk_i) begin
   if(!rst_n_i) begin

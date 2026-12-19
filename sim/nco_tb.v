@@ -5,7 +5,7 @@ module nco_tb();
 
 localparam C_CLK_FREQ = 4800;
 localparam C_CLK_PERIOD = 1_000_000_000 / C_CLK_FREQ;
-localparam C_SIZE = $clog2(C_CLK_FREQ / 2);
+localparam C_SIZE = $clog2(C_CLK_FREQ);
 
 reg clk_s = 0;
 reg rst_n_s = 0;
